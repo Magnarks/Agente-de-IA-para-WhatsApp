@@ -27,7 +27,7 @@ def _descargar_post_twitter(url, intentos=3):
         'cookiesfrombrowser': ('chrome',),
         'impersonate': ImpersonateTarget.from_str('chrome'),
         'http_headers': {
-            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.8103.50 Safari/537.36'
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.8103.78 Safari/537.36'
         }
     }
 
